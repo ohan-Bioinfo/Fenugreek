@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fenugreek (Trigonella foenum-graecum) diversity panel</title><style>
+*{box-sizing:border-box}
+body{margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;
+     line-height:1.5;color:#1a1a1a;background:#f4f5f7}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+header{background:#1F6FB4;color:#fff;padding:18px 16px}
+header .wrap{padding:0}
+h1{margin:0;font-size:22px}
+h2{font-size:17px;margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid #d8dbe0}
+.sub{opacity:.9;font-size:14px;margin-top:4px}
+.card{background:#fff;border:1px solid #dfe2e7;border-radius:8px;padding:14px 16px;margin:14px 0}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid #e6e8ec;vertical-align:top}
+th{width:42%;color:#4a4f57;font-weight:bold}
+.big{font-size:30px;font-weight:bold;letter-spacing:.5px}
+.fp{font-family:"DejaVu Sans Mono",Consolas,monospace;font-size:14px;word-break:break-all;
+    background:#f7f8fa;border:1px solid #e2e5ea;border-radius:6px;padding:10px}
+.grid{display:flex;flex-wrap:wrap;gap:2px;margin-top:8px}
+.cell{width:17px;height:22px;border-radius:2px;color:#fff;font-size:10px;font-weight:bold;
+      display:flex;align-items:center;justify-content:center}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:13px;align-items:center}
+.chip{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:5px;
+      vertical-align:-2px;border:1px solid #b9bec6}
+a{color:#1F6FB4}
+.back{display:inline-block;margin-top:20px}
+footer{color:#6b7079;font-size:13px;margin:26px 0 40px}
+input[type=search]{width:100%;padding:10px;font-size:16px;border:1px solid #c8ccd3;border-radius:6px}
+.hint{color:#6b7079;font-size:13px;margin:6px 0 0}
+.qr{width:150px;height:150px;image-rendering:pixelated}
+@media(max-width:520px){.cell{width:14px;height:19px;font-size:9px}th{width:50%}}
+</style></head>
+<body>
+<header><div class="wrap"><h1>Fenugreek (Trigonella foenum-graecum) diversity panel</h1>
+<div class="sub">25 accessions - DNA fingerprinting reference</div></div></header>
+<div class="wrap">
+<div class="card">
+<input type="search" id="q" placeholder="Filter by accession, gene-bank code, region or lineage&hellip;"
+       oninput="var v=this.value.toLowerCase();
+       document.querySelectorAll('#t tbody tr').forEach(function(r){
+         r.style.display = r.innerText.toLowerCase().indexOf(v)>-1 ? '' : 'none';});">
+<p class="hint">25 accessions. Each page shows the accession record and its 43-marker DNA fingerprint.</p>
+</div>
+<div class="card"><table id="t">
+<thead><tr><th style="width:auto">Accession</th><th style="width:auto">Gene-bank code</th>
+<th style="width:auto">Region</th><th style="width:auto">Collection site</th><th style="width:auto">Lineage</th></tr></thead>
+<tbody><tr><td><a href="Fen1.html"><b>Fen1</b></a></td><td>51</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L1</td></tr><tr><td><a href="Fen2.html"><b>Fen2</b></a></td><td>52</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L1</td></tr><tr><td><a href="Fen3.html"><b>Fen3</b></a></td><td>163</td><td>Saudi-South</td><td>Jazan</td><td>L2</td></tr><tr><td><a href="Fen4.html"><b>Fen4</b></a></td><td>276</td><td>Saudi-South</td><td>Aseer</td><td>L1</td></tr><tr><td><a href="Fen5.html"><b>Fen5</b></a></td><td>290</td><td>Saudi-South</td><td>Aseer</td><td>admixed</td></tr><tr><td><a href="Fen6.html"><b>Fen6</b></a></td><td>294</td><td>Saudi-South</td><td>Aseer</td><td>admixed</td></tr><tr><td><a href="Fen7.html"><b>Fen7</b></a></td><td>301</td><td>Saudi-South</td><td>Aseer</td><td>L2</td></tr><tr><td><a href="Fen8.html"><b>Fen8</b></a></td><td>320</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L1</td></tr><tr><td><a href="Fen9.html"><b>Fen9</b></a></td><td>574</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L1</td></tr><tr><td><a href="Fen10.html"><b>Fen10</b></a></td><td>612</td><td>Saudi-Central</td><td>Unizah</td><td>L1</td></tr><tr><td><a href="Fen11.html"><b>Fen11</b></a></td><td>684</td><td>Saudi-South</td><td>Al-Baha</td><td>L2</td></tr><tr><td><a href="Fen12.html"><b>Fen12</b></a></td><td>742</td><td>Saudi-East</td><td>Eastern Province</td><td>L1</td></tr><tr><td><a href="Fen13.html"><b>Fen13</b></a></td><td>840</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L1</td></tr><tr><td><a href="Fen14.html"><b>Fen14</b></a></td><td>859</td><td>Saudi-East</td><td>Eastern Province</td><td>L1</td></tr><tr><td><a href="Fen16.html"><b>Fen16</b></a></td><td>1555</td><td>Unknown</td><td>Unknown (no passport data)</td><td>L1</td></tr><tr><td><a href="Fen17.html"><b>Fen17</b></a></td><td>1268</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L2</td></tr><tr><td><a href="Fen19.html"><b>Fen19</b></a></td><td>1304</td><td>Saudi-Central</td><td>Al-Madinah</td><td>L1</td></tr><tr><td><a href="Fen20.html"><b>Fen20</b></a> (Giza-1)</td><td>1572</td><td>Foreign</td><td>Giza 1</td><td>L2</td></tr><tr><td><a href="Fen21.html"><b>Fen21</b></a> (Giza-30)</td><td>1573</td><td>Foreign</td><td>Giza 30</td><td>L2</td></tr><tr><td><a href="Fen22.html"><b>Fen22</b></a> (Jabali)</td><td>1574</td><td>Foreign</td><td>Jabali</td><td>L2</td></tr><tr><td><a href="Fen23.html"><b>Fen23</b></a></td><td>1575</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L1</td></tr><tr><td><a href="Fen24.html"><b>Fen24</b></a></td><td>1576</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L1</td></tr><tr><td><a href="Fen25.html"><b>Fen25</b></a></td><td>1577</td><td>Saudi-Central</td><td>Al-Qassim</td><td>L1</td></tr><tr><td><a href="Fen26.html"><b>Fen26</b></a></td><td>1578</td><td>Saudi-South</td><td>Jazan</td><td>L1</td></tr><tr><td><a href="Fen28.html"><b>Fen28</b></a> (Yemeni)</td><td>1581</td><td>Foreign</td><td>Yemeni</td><td>L1</td></tr></tbody></table></div>
+<div class="card"><table>
+<tr><th>Fingerprint panel</th><td>43 LD-independent SNPs on all 8 pseudochromosomes</td></tr>
+<tr><th>Discrimination</th><td>every accession pair differs at &ge; 5 markers; 8 markers already separate all 300 pairs</td></tr>
+<tr><th>Probability of identity</th><td>3.9 &times; 10<sup>-11</sup></td></tr>
+<tr><th>Duplicates</th><td>none (highest pairwise identity 0.952, Fen8 &ndash; Fen10)</td></tr>
+</table></div>
+<p><a href="fingerprints.csv">fingerprints.csv</a> &middot; <a href="markers.csv">markers.csv</a> &middot;
+<a href="https://github.com/ohan-Bioinfo/Fenugreek">pipeline and source</a></p>
+<footer><p>Pages are self-contained and work offline. Coordinates refer to the
+<i>T. corniculata</i> reference GCA_047302345.1 used for read alignment.</p></footer>
+</div>
+</body></html>
